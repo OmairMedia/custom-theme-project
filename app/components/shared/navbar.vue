@@ -3,8 +3,9 @@
         <NuxtLink to="/">Logo</NuxtLink>
         <nav>
             <NuxtLink to="/">Home</NuxtLink>
-            <NuxtLink to="/about">About</NuxtLink>
-            <NuxtLink to="/contact">Contact</NuxtLink>
+            <NuxtLink to="/">About</NuxtLink>
+            <NuxtLink to="/">Contact</NuxtLink>
+            <SharedThemeSwitcher/>
         </nav>
     </div>
 </template>

@@ -1,0 +1,10 @@
+{
+  "spacing": {
+    "xs": { "value": "{spacing.core.2}" },
+    "sm": { "value": "{spacing.core.4}" },
+    "md": { "value": "{spacing.core.6}" },
+    "lg": { "value": "{spacing.core.8}" },
+    "xl": { "value": "{spacing.core.12}" },
+    "2xl": { "value": "{spacing.core.16}" }
+  }
+}

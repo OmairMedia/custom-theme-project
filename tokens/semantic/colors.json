@@ -1,0 +1,70 @@
+{
+  "color": {
+    "background": {
+      "primary": {
+        "value": "{color.core.gray.50}",
+        "darkValue": "{color.core.gray.950}"
+      },
+      "secondary": {
+        "value": "{color.core.gray.100}",
+        "darkValue": "{color.core.gray.900}"
+      },
+      "tertiary": {
+        "value": "{color.core.gray.200}",
+        "darkValue": "{color.core.gray.800}"
+      }
+    },
+    "text": {
+      "primary": {
+        "value": "{color.core.gray.900}",
+        "darkValue": "{color.core.gray.50}"
+      },
+      "secondary": {
+        "value": "{color.core.gray.600}",
+        "darkValue": "{color.core.gray.400}"
+      },
+      "tertiary": {
+        "value": "{color.core.gray.500}",
+        "darkValue": "{color.core.gray.500}"
+      }
+    },
+    "border": {
+      "primary": {
+        "value": "{color.core.gray.200}",
+        "darkValue": "{color.core.gray.700}"
+      },
+      "secondary": {
+        "value": "{color.core.gray.300}",
+        "darkValue": "{color.core.gray.600}"
+      }
+    },
+    "brand": {
+      "primary": {
+        "value": "{color.core.blue.500}",
+        "darkValue": "{color.core.blue.400}"
+      },
+      "hover": {
+        "value": "{color.core.blue.600}",
+        "darkValue": "{color.core.blue.500}"
+      }
+    },
+    "success": {
+      "primary": {
+        "value": "{color.core.green.500}",
+        "darkValue": "{color.core.green.500}"
+      }
+    },
+    "error": {
+      "primary": {
+        "value": "{color.core.red.500}",
+        "darkValue": "{color.core.red.500}"
+      }
+    },
+    "warning": {
+      "primary": {
+        "value": "{color.core.yellow.500}",
+        "darkValue": "{color.core.yellow.500}"
+      }
+    }
+  }
+}

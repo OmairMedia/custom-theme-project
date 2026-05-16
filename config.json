@@ -1,17 +1,16 @@
 {
-    "source": [
-        "tokens/**/*.json"
-    ],
-    "platforms": {
-        "css": {
-            "transformGroup": "css",
-            "buildPath": "app/assets/css/",
-            "files": [
-                {
-                    "destination": "_variables.css",
-                    "format": "css/variables"
-                }
-            ]
+  "source": ["tokens/**/*.json"],
+  "platforms": {
+    "css-light": {
+      "transformGroup": "css",
+      "buildPath": "app/assets/css/",
+      "files": [
+        {
+          "destination": "tokens.css",
+          "format": "css/variables",
+          "options": { "selector": ":root" }
         }
+      ]
     }
+  }
 }

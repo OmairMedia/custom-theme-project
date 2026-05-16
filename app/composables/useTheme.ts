@@ -1,33 +1,15 @@
-import { useLocalStorage } from '@vueuse/core'
+import { useDark, useToggle } from '@vueuse/core'
 
 export const useTheme = () => {
-    // Select A Theme Logic
+    const theme = computed(() => isDark.value ? 'dark' : 'light')
+    const isDark = useDark({
+        storageKey: 'vueuse-color-scheme',
+        valueDark: 'dark',
+        valueLight: 'light',
+    })
 
-    const theme = useLocalStorage('theme', 'light')
-
-    const setTheme = (newTheme: 'light' | 'dark') => {
-        // Client Side 
-        if (process.client) {
-          theme.value = newTheme
-        }
-
-        // Server Side - Use Cookie - SSR 
-        const cookie = useCookie('theme', {
-            maxAge: 60 * 60 * 24 * 365, // 1 year
-            sameSite: 'lax'
-        })
-        cookie.value = newTheme
-    }
-
-
-    const initTheme = () => {
-        if(process.client) {
-            const stored = theme.value as 'light' | 'dark'
-            if(stored) {
-                setTheme(stored)
-            }
-        }
-    }
-
-    return {theme, setTheme, initTheme}
+    const toggleTheme = useToggle(isDark)
+    
+ 
+    return { isDark, toggleTheme, theme }
 }

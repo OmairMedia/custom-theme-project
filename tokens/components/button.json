@@ -1,0 +1,38 @@
+{
+  "button": {
+    "primary": {
+      "background": {
+        "value": "{color.brand.primary}",
+        "darkValue": "{color.brand.primary}"
+      },
+      "backgroundHover": {
+        "value": "{color.brand.hover}",
+        "darkValue": "{color.brand.hover}"
+      },
+      "text": {
+        "value": "#ffffff",
+        "darkValue": "#ffffff"
+      },
+      "padding": {
+        "value": "{spacing.sm} {spacing.md}"
+      },
+      "borderRadius": {
+        "value": "{radius.core.md}"
+      }
+    },
+    "secondary": {
+      "background": {
+        "value": "{color.background.secondary}",
+        "darkValue": "{color.background.secondary}"
+      },
+      "text": {
+        "value": "{color.text.primary}",
+        "darkValue": "{color.text.primary}"
+      },
+      "border": {
+        "value": "{color.border.primary}",
+        "darkValue": "{color.border.primary}"
+      }
+    }
+  }
+}

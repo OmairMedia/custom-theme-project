@@ -7,14 +7,14 @@
 <script setup lang="ts">
 import { useTheme } from '~/composables/useTheme';
 
-const {theme, setTheme, initTheme} = useTheme()
+// const {} = useTheme()
 
-const themeCookie = useCookie('theme')
-if(themeCookie.value) {
-  theme.value = themeCookie.value as 'light' | 'dark'
-}
+// const themeCookie = useCookie('theme')
+// if(themeCookie.value) {
+//   theme.value = themeCookie.value as 'light' | 'dark'
+// }
 
-onMounted(() => {
-  initTheme()
-})
+// onMounted(() => {
+//   initTheme()
+// })
 </script> 

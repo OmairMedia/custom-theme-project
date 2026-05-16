@@ -8,7 +8,8 @@
     "generate": "nuxt generate",
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare",
-    "style-build": "style-dictionary build"
+    "style-build": "style-dictionary build",
+    "tokens": "node build-tokens.js"
   },
   "dependencies": {
     "@vueuse/core": "^14.3.0",
