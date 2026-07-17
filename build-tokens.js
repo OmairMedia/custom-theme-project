@@ -1,4 +1,4 @@
-const StyleDictionary = require("style-dictionary");
+import StyleDictionary from "style-dictionary";
 
 /**
  * Format wrapper that swaps 'value' with 'darkValue' for dark mode
